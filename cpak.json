@@ -4,7 +4,7 @@
   "name": "RustDesk",
   "description": "Remote desktop software for secure connections.",
   "version": "1.4.9",
-  "image": "ghcr.io/containerpak/rustdesk@sha256:e95e2f058efb1cd0038c1e5ee258661a4451aa208341434cc4660effc090e1de",
+  "image": "ghcr.io/containerpak/rustdesk@sha256:ad15ed18f2f0241a5a46062cd6aaadc05ed95da2b8bd30ec9b35e1311fa66e0d",
   "binaries": [
     "/usr/bin/rustdesk"
   ],
